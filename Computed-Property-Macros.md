@@ -52,6 +52,9 @@ import duration from 'ember-moment/computeds/duration';
 import humanize from 'ember-moment/computeds/humanize';
 
 export default Ember.Component.extend({
-  computedDuration: humanize(duration(10, 'hours'))
+  moment: Ember.inject.service(),
+  computedDuration: humanize(duration(10, 'hours')), // -> '10 hours'
+  globalLocalizedDuration: humanize(locale(duration(10, 'hours'), 'moment.locale')), // -> '10 hours'
+  globalLocalizedDuration: humanize(locale(duration(10, 'hours'), 'fr')), // -> '10 heures'
 });
 ```
