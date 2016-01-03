@@ -30,7 +30,7 @@ import momentComputed from 'ember-moment/computeds/moment';
 import fromNow from 'ember-moment/computeds/from-now';
 
 export default Ember.Component.extend({
-  computedFromNow: fromNow(momentComputed('12-25-1995', 'MM-DD-YYYY'), false), // -> '2 years ago
+  computedFromNow: fromNow(momentComputed('12-25-1995', 'MM-DD-YYYY'), false), // -> 2 years ago
 });
 ```
 
@@ -41,7 +41,7 @@ import momentComputed from 'ember-moment/computeds/moment';
 import fromNow from 'ember-moment/computeds/from-now';
 
 export default Ember.Component.extend({
-  computedToNow: toNow(momentComputed('12-25-1995', 'MM-DD-YYYY'), false), // -> 'in 20 years'
+  computedToNow: toNow(momentComputed('12-25-1995', 'MM-DD-YYYY'), false), // -> in 20 years
 });
 ```
 
@@ -54,7 +54,7 @@ import humanize from 'ember-moment/computeds/humanize';
 export default Ember.Component.extend({
   moment: Ember.inject.service(),
   computedDuration: humanize(duration(10, 'hours')), // -> '10 hours'
-  globalLocalizedDuration: humanize(locale(duration(10, 'hours'), 'moment.locale')), // -> '10 hours'
-  globalLocalizedDuration: humanize(locale(duration(10, 'hours'), 'fr')), // -> '10 heures'
+  globalLocalizedDuration: humanize(locale(duration(10, 'hours'), 'moment.locale')), // -> 10 hours
+  globalLocalizedDuration: humanize(locale(duration(10, 'hours'), 'fr')), // -> 10 heures
 });
 ```
