@@ -1,13 +1,13 @@
 New to 6.0.0, is computed property composition to allow for an API familiar with moment.  All of the computeds should support all the arguments, in the same order, as detailed in the [moment API](http://momentjs.com/docs/).
 
 Supported APIs:
-* `format`
-* `moment`
-* `locale`
-* `fromNow`
-* `toNow`
-* `duration`
- * `humanize`
+* `format` -> moment().format()
+* `moment` -> moment()
+* `locale` -> moment.locale()
+* `fromNow` -> moment.fromNow()
+* `toNow` -> moment.toNow()
+* `duration` -> moment.duration()
+ * `humanize` -> duration.humanize()
 
 ## Moment/Format/Locale
 
