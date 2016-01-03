@@ -1,4 +1,4 @@
-New to 6.0.0, is the ability to compose computed property macros together in a way familiar with Moment's API.  All of the arguments should be supported in the exact order of the documentation provided by moment.
+New to 6.0.0, is computed property composition to allow for an API familiar with moment.  All of the computeds should support all the arguments, in the same order, as detailed in the [moment API](http://momentjs.com/docs/).
 
 Supported APIs:
 * `format`
