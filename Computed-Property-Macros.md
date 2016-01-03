@@ -1,11 +1,11 @@
 Supported:
-* moment
-* format
-* locale
-* fromNow
-* toNow
-* duration
- * humanize
+* `moment`
+* `format`
+* `locale`
+* `fromNow`
+* `toNow`
+* `duration`
+ * `humanize`
 
 ## Moment
 ## Format
