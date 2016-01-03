@@ -2,18 +2,12 @@ New to 6.0.0, is computed property composition to allow for an API familiar with
 
 Supported APIs:
 * `format`
- * import `ember-moment/computeds/format`
 * `moment`
- * import `ember-moment/computeds/moment`
 * `locale`
- * import `ember-moment/computeds/locale`
 * `fromNow`
- * import `ember-moment/computeds/fromNow`
 * `toNow`
- * import `ember-moment/computeds/toNow`
 * `duration`
- * import `ember-moment/computeds/duration`
- * `ember-moment/computeds/humanize` similar to `duration.humanize()`
+ * `humanize`
 
 ## Moment/Format/Locale
 
