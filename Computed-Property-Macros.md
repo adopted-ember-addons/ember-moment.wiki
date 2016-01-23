@@ -3,11 +3,13 @@ New to 6.0.0, is computed property composition to allow for an API familiar with
 Supported APIs:
 * `format`
 * `moment`
-* `locale`
+* `calendar`
 * `fromNow`
 * `toNow`
 * `duration`
  * `humanize`
+* `tz`
+* `locale`
 
 ## Moment/Format/Locale
 
