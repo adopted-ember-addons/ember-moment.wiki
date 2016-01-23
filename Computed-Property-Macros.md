@@ -47,6 +47,17 @@ export default Ember.Component.extend({
 });
 ```
 
+## Calendar
+
+```js
+import calendar from 'ember-moment/computeds/calendar';
+
+export default Ember.Component.extend({
+  moment: Ember.inject.service(),
+  computed: calendar('2013-01-01T02:30:26Z', '2013-01-01T12:00:00Z'), // -> Yesterday at 6:30 PM
+  tzExample: calendar(tz('2013-01-01T02:30:26Z', 'America/New_York'), '2013-01-01T12:00:00Z'), // -> Yesterday at 9:30 PM
+});
+```
 ## Duration/Humanize
 
 ```js
