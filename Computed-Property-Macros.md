@@ -47,10 +47,11 @@ export default Ember.Component.extend({
 });
 ```
 
-## Calendar
+## Calendar/TimeZone
 
 ```js
 import calendar from 'ember-moment/computeds/calendar';
+import tz from 'ember-moment/computeds/tz';
 
 export default Ember.Component.extend({
   moment: Ember.inject.service(),
