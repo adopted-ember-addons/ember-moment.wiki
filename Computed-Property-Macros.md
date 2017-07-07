@@ -40,7 +40,7 @@ export default Ember.Component.extend({
 
 ```js
 import momentComputed from 'ember-moment/computeds/moment';
-import fromNow from 'ember-moment/computeds/from-now';
+import toNow from 'ember-moment/computeds/to-now';
 
 export default Ember.Component.extend({
   computedToNow: toNow(momentComputed('12-25-1995', 'MM-DD-YYYY'), false), // -> in 20 years
