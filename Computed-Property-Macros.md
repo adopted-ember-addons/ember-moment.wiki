@@ -21,7 +21,13 @@ import locale from 'ember-moment/computeds/locale';
 export default Ember.Component.extend({
   moment: Ember.inject.service(),
   createdOn: new Date('01/02/2016'),
-  createdOnFormatted: format(locale(momentComputed('createdOn'), 'moment.locale'), 'MMMM DD, YYYY')
+  createdOnFormatted: format(
+    locale(
+      momentComputed('createdOn'),
+      'moment.locale'
+    ),
+    'MMMM DD, YYYY'
+  )
 });
 ```
 
@@ -32,7 +38,10 @@ import momentComputed from 'ember-moment/computeds/moment';
 import fromNow from 'ember-moment/computeds/from-now';
 
 export default Ember.Component.extend({
-  computedFromNow: fromNow(momentComputed('12-25-1995', 'MM-DD-YYYY'), false), // -> 2 years ago
+  computedFromNow: fromNow(
+    momentComputed('12-25-1995', 'MM-DD-YYYY'),
+    false
+  ), // -> 2 years ago
 });
 ```
 
@@ -43,7 +52,10 @@ import momentComputed from 'ember-moment/computeds/moment';
 import toNow from 'ember-moment/computeds/to-now';
 
 export default Ember.Component.extend({
-  computedToNow: toNow(momentComputed('12-25-1995', 'MM-DD-YYYY'), false), // -> in 20 years
+  computedToNow: toNow(
+    momentComputed('12-25-1995', 'MM-DD-YYYY'),
+    false
+  ), // -> in 20 years
 });
 ```
 
