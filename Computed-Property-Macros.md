@@ -14,7 +14,7 @@ Supported APIs:
 ## Moment/Format/Locale
 
 ```js
-import momentComputed from 'ember-moment/computeds/moment';
+import _moment from 'ember-moment/computeds/moment';
 import format from 'ember-moment/computeds/format';
 import locale from 'ember-moment/computeds/locale';
 
@@ -23,7 +23,7 @@ export default Ember.Component.extend({
   createdOn: new Date('01/02/2016'),
   createdOnFormatted: format(
     locale(
-      momentComputed('createdOn'),
+      _moment('createdOn'),
       'moment.locale'
     ),
     'MMMM DD, YYYY'
@@ -34,12 +34,12 @@ export default Ember.Component.extend({
 ## From Now
 
 ```js
-import momentComputed from 'ember-moment/computeds/moment';
+import _moment from 'ember-moment/computeds/moment';
 import fromNow from 'ember-moment/computeds/from-now';
 
 export default Ember.Component.extend({
   computedFromNow: fromNow(
-    momentComputed('12-25-1995', 'MM-DD-YYYY'),
+    _moment('12-25-1995', 'MM-DD-YYYY'),
     false
   ), // -> 2 years ago
 });
@@ -48,12 +48,12 @@ export default Ember.Component.extend({
 ## To Now
 
 ```js
-import momentComputed from 'ember-moment/computeds/moment';
+import _moment from 'ember-moment/computeds/moment';
 import toNow from 'ember-moment/computeds/to-now';
 
 export default Ember.Component.extend({
   computedToNow: toNow(
-    momentComputed('12-25-1995', 'MM-DD-YYYY'),
+    _moment('12-25-1995', 'MM-DD-YYYY'),
     false
   ), // -> in 20 years
 });
